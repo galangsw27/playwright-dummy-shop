@@ -1,0 +1,1 @@
+{"compilerOptions":{"esModuleInterop":true,"module":"commonjs","moduleResolution":"node","skipLibCheck":true,"strict":true,"target":"ES2022","types":["node"]},"include":["tests/**/*.ts","pages/**/*.ts","fixtures/**/*.ts","playwright.config.ts"]}
